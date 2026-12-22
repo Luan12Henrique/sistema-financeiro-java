@@ -2,7 +2,7 @@
 
 Aplicação desktop para controle financeiro pessoal, desenvolvida em **Java**, com interface gráfica **Java Swing** e banco de dados **SQLite**. O projeto utiliza **Maven** para gerenciamento de dependências e organização da compilação.
 
-> Projeto acadêmico e pessoal, em desenvolvimento. Algumas melhorias e ajustes ainda podem ser realizados.
+> Projeto pessoal, em desenvolvimento. Algumas melhorias e ajustes ainda podem ser realizados.
 
 ## Funcionalidades
 
