@@ -1,0 +1,30 @@
+# Maven e arquivos compilados
+target/
+*.class
+
+# Bancos de dados SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Configurações locais
+.vscode/
+.idea/
+.env
+.env.*
+
+# Arquivos do DB Browser
+*.sqbpro
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
